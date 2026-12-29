@@ -8,7 +8,7 @@ Most of what I do sits between the board and the system — schematic and PCB de
 and signal integrity, CAN/SPI/I²C/UART bring-up, sensor integration, and the bench work to prove a
 design does what the requirements said it would.
 
-**calebhylkema6@gmail.com** · [LinkedIn](https://www.linkedin.com/in/calebhylkema/)
+**calebhylkema6@gmail.com** · [calebhylkema.github.io](https://calebhylkema.github.io) · [LinkedIn](https://www.linkedin.com/in/calebhylkema/)
 
 ---
 
