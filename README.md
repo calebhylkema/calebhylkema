@@ -58,5 +58,6 @@ method, presented at the company intern expo.
 
 ### Tools
 
-Altium Designer · STM32 / STM32CubeMX · C, C++, Python, MATLAB · CAN, SPI, I²C, UART · ROS 2 / Nav2 ·
-LTspice · Verilog/Vivado (learning) · oscilloscopes, logic analyzers, VNA
+Altium Designer · STM32 / STM32CubeMX · C, C++, Python, MATLAB · CAN, SPI, I²C, UART, Ethernet, USB ·
+bare-metal and interrupt/DMA-driven firmware · ROS 2 / Nav2 · LTspice · oscilloscopes, logic
+analyzers, VNA
